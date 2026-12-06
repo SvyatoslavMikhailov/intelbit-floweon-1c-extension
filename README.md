@@ -1,5 +1,15 @@
 # intelbit-floweon-1c-extension
 
+> [!WARNING]
+> **Репозиторий устарел и не развивается.** Фловеон больше не использует это расширение
+> (HTTP-сервисы `hs/intelbit_floweon`, EnterpriseData, вебхуки этой версии).
+>
+> Сторона 1С для Фловеона — **интеграционный API** общего расширения `intelbit_1C`.
+> Его контракт (OpenAPI) и коннектор, который с ним работает, —
+> [`intelbit-floweon-connector-onec`](https://github.com/SvyatoslavMikhailov/intelbit-floweon-connector-onec)
+> ([`contracts/integration/openapi.yaml`](https://github.com/SvyatoslavMikhailov/intelbit-floweon-connector-onec/blob/main/contracts/integration/openapi.yaml)).
+> Плагины Фловеона пишутся на [`intelbit-floweon-sdk`](https://github.com/SvyatoslavMikhailov/intelbit-floweon-sdk).
+
 Расширение конфигурации 1С (УТ 11.5, КА 2.5, ERP 2.5) для **Интелбит.Фловеон** — открытой интеграционной шины данных для торговых компаний.
 
 Устанавливается как расширение конфигурации (не правит типовую), что сохраняет поддержку конфигурации клиента.
